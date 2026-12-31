@@ -63,6 +63,23 @@
       "anh": "video-03-nakamura/thumb.jpg",
       "hen_gio": "2027-01-10T09:00:00Z",
       "khai_ai": false
+    },
+    {
+      "id": "video-04-tet-moi-nam",
+      "tieu_de": "Vì sao Tết mỗi năm một ngày, có năm Việt Nam ăn Tết khác Trung Quốc?",
+      "mo_ta": "Tết 2026 là ngày 17/2, Tết 2027 là ngày 6/2, Tết 2028 là ngày 26/1. Video giải thích vì sao âm lịch làm Tết lùi khoảng 11 ngày mỗi năm, vì sao cần tháng nhuận, luật tháng đông chí, và vì sao một tiếng chênh giữa giờ Hà Nội và Bắc Kinh làm Tết miền Bắc Việt Nam sớm hơn Trung Quốc một ngày năm 1968, và làm Tết Việt Nam lệch Trung Quốc năm 1985 và 2030.\n\n00:00 Mở đầu\n00:19 Lịch theo mặt trăng\n00:57 Tháng nhuận\n01:25 Luật của ngày đông chí\n01:38 Một tiếng đồng hồ\n02:05 Hai cái Tết lạ\n02:29 Lời kết\n\nNguồn: Đài Thiên văn Hồng Kông (bảng lịch), VietnamPlus, VnExpress, Znews, Tiền Phong, Wikipedia (Tết, Vietnamese calendar), ghi chú về lịch Trung Hoa của Đại học Oslo.\nHình ảnh và nhân vật là tranh minh họa vẽ lại; sơ đồ mặt trời, trái đất, mặt trăng không đúng tỉ lệ. Nhạc nền do kênh tự làm. Giọng đọc được tạo bằng AI.\n\n#tet #tet2027 #licham #chuyenla #lichsu",
+      "video": "video-04-tet-moi-nam/video.mp4",
+      "anh": "video-04-tet-moi-nam/thumb.jpg",
+      "hen_gio": "2026-12-31T12:00:00Z",
+      "khai_ai": false
+    },
+    {
+      "id": "short-12-lap-xuan",
+      "tieu_de": "Sao năm Đinh Mùi 2027 lại không có ngày Lập Xuân? #shorts",
+      "mo_ta": "Năm 2027, Lập Xuân là ngày 4/2, tức 28 tháng Chạp năm Bính Ngọ, hai ngày trước Tết Đinh Mùi. Lập Xuân năm 2028 là ngày 4/2, sau Tết Mậu Thân (26/1). Vì vậy cả năm Đinh Mùi không có ngày Lập Xuân. Dân gian gọi đây là năm mù, năm góa; các nhà thiên văn nói đây chỉ là chuyện cách tính lịch.\n\nNguồn: Tiền Phong, Znews, Đài Thiên văn Hồng Kông (lịch 2027).\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #lapxuan #chuyenla #shorts",
+      "video": "short-12-lap-xuan/video.mp4",
+      "hen_gio": "2027-01-01T09:00:00Z",
+      "khai_ai": false
     }
   ]
 }
