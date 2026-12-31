@@ -1,162 +1,197 @@
 {
-  "video": [
-    {
-      "id": "kiem-tra-1",
-      "tieu_de": "Video kiểm tra (riêng tư, xoá được)",
-      "mo_ta": "Video thử chức năng tự đăng. Để riêng tư, xoá được.",
-      "video": "kiem-tra/test.mp4",
-      "che_do": "private"
-    },
-    {
-      "id": "short-04-giang-a",
-      "tieu_de": "Con tàu chết nhiều người hơn Titanic mà ít ai biết tên #shorts",
-      "mo_ta": "Năm 1948, tàu khách Giang Á rời Thượng Hải, chở gần gấp đôi sức chứa, rồi nổ tung gần cửa sông Hoàng Phố. Số người chết ước tính từ 2.750 tới gần 4.000. Bản đầy đủ có trên kênh: \"Con tàu chết nhiều người hơn Titanic mà ít ai biết tên | Tàu Giang Á 1948\".\n\nNguồn: Wikipedia (SS Kiangya), The Maritime Executive, That's Shanghai, Le Figaro Nautisme.\nHình ảnh là tranh minh họa vẽ lại, không phải ảnh thật.\n\n#lichsu #chuyenla #taugianga #shorts",
-      "video": "short-04-giang-a/video.mp4",
-      "hen_gio": "2027-01-02T09:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-05-guantanamo",
-      "tieu_de": "Mỹ trả tiền thuê đất mỗi năm, Cuba không thèm lĩnh #shorts",
-      "mo_ta": "Năm 1903, Mỹ thuê vùng vịnh Guantánamo của Cuba với giá 2.000 đồng tiền vàng mỗi năm. Năm 1934, số tiền được đổi thành 4.085 đô la. Sau cách mạng năm 1959, Cuba không lĩnh séc nữa. Fidel Castro nói chỉ một tờ từng được lĩnh, do nhầm lẫn. Hợp đồng chỉ chấm dứt khi cả hai nước cùng đồng ý.\n\nNguồn: Wikipedia (Guantanamo Bay), Star Tribune 10/10/2014, Fox News 7/7/2014, NZ Herald, Now I Know.\nHình ảnh là tranh minh họa vẽ lại; bản đồ là sơ đồ minh họa, không đúng tỉ lệ.\n\n#lichsu #chuyenla #cuba #shorts",
-      "video": "short-05-guantanamo/video.mp4",
-      "hen_gio": "2027-01-04T09:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-06-tet-1985",
-      "tieu_de": "Năm 1985, Việt Nam ăn Tết sớm hơn Trung Quốc cả một tháng #shorts",
-      "mo_ta": "Mùng 1 Tết Ất Sửu ở Việt Nam là ngày 21/1/1985, còn ở Trung Quốc là ngày 20/2/1985. Lý do: giờ Hà Nội chậm hơn giờ Bắc Kinh một tiếng, nên đông chí năm 1984 rơi vào 21/12 ở Hà Nội nhưng 22/12 ở Bắc Kinh, và các tháng âm lịch sau đó được xếp khác nhau.\n\nNguồn: Wikipedia (Vietnamese calendar), Hồ Ngọc Đức \"Computing the Vietnamese lunar calendar\" (Đại học Leipzig), lịch âm dương báo Nghệ An.\n\n#tet #tet2027 #lichsu #chuyenla #shorts",
-      "video": "short-06-tet-1985/video.mp4",
-      "hen_gio": "2027-01-05T00:30:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-07-sam-ratulangi",
-      "tieu_de": "Sao con tàu không một bóng người lại trôi vào biển Myanmar? #shorts",
-      "mo_ta": "Cuối tháng 8/2018, ngư dân Myanmar gặp tàu hàng Sam Ratulangi PB 1600 trôi gần Yangon, không người, không hàng. Hải quân Myanmar tìm ra tàu kéo Independence với 13 thủy thủ Indonesia: con tàu cũ đang được kéo từ Jakarta sang Bangladesh để phá dỡ thì dây cáp đứt trong thời tiết xấu.\n\nNguồn: AFP qua Dawn (2/9/2018), SBS News (1/9/2018), AP qua ABC7 (2/9/2018).\nHình ảnh và nhân vật là tranh minh họa vẽ lại; bản đồ là sơ đồ minh họa, không đúng tỉ lệ. Nhạc nền do kênh tự làm.\n\n#tauma #chuyenla #bian #shorts",
-      "video": "short-07-sam-ratulangi/video.mp4",
-      "hen_gio": "2027-01-06T09:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-08-nam-con-meo",
-      "tieu_de": "Sao người Việt có năm con mèo, còn Trung Quốc là năm con thỏ? #shorts",
-      "mo_ta": "Trung Quốc có năm con thỏ và con bò, Việt Nam lại có con mèo và con trâu. Cách giải thích hay gặp nhất là chữ Mão đọc gần giống chữ mèo, cũng có người nghĩ tới con mèo bắt chuột ngoài đồng lúa. Nhưng không ai biết chắc người Việt đổi thỏ thành mèo từ khi nào, vì sách xưa vẫn có con thỏ.\n\nNguồn: VnExpress International (2023), NPR (21/1/2023), Wikipedia (Cat (zodiac), Vietnamese calendar).\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #12congiap #chuyenla #shorts",
-      "video": "short-08-nam-con-meo/video.mp4",
-      "hen_gio": "2027-01-07T00:30:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-09-nam-1752",
-      "tieu_de": "Sao người Anh ngủ ngày 2/9 mà thức dậy đã là 14/9? #shorts",
-      "mo_ta": "Năm 1752, nước Anh bỏ lịch Julius để dùng lịch Gregory. Ngày 2/9 được nối thẳng sang ngày 14/9, và ngày đầu năm dời từ 25/3 sang 1/1. Nhiều nước châu Âu đã đổi từ năm 1582. Chuyện dân chúng nổi loạn đòi lại 11 ngày đến nay vẫn chưa chắc có thật.\n\nNguồn: History Today, The National Archives (Anh), Mental Floss.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#lichsu #chuyenla #lich #shorts",
-      "video": "short-09-nam-1752/video.mp4",
-      "hen_gio": "2027-01-09T09:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "video-03-nakamura",
-      "tieu_de": "Sao người lính cuối cùng rời rừng lại không phải người Nhật? | Nakamura Teruo",
-      "mo_ta": "Tháng 12/1974, lính Indonesia tìm thấy một người lính của quân đội Nhật vẫn sống trong rừng trên đảo Morotai. Ông là người Amis ở Đài Loan, tên thật Attun Palalin, trong quân Nhật mang tên Nakamura Teruo. Quân Nhật đã báo tử ông từ năm 1944. Trở về, ông về thẳng Đài Loan, và mất năm 1979.\n\n00:00 Mở đầu\n00:16 Chàng trai người Amis\n00:38 Bị báo tử\n00:50 Ba mươi năm trong rừng\n01:05 Được tìm thấy\n01:13 Trở về\n01:33 Lời kết\n\nNguồn: Wikipedia (Teruo Nakamura), Taipei Times (3/1/2016), TIME (1975), The Jakarta Post, Guinness World Records.\nHình ảnh và nhân vật là tranh minh họa vẽ lại, không phải ảnh thật. Nhạc nền do kênh tự làm. Giọng đọc được tạo bằng AI.\n\n#lichsu #chuyenla #thechien2 #dailoan",
-      "video": "video-03-nakamura/video.mp4",
-      "anh": "video-03-nakamura/thumb.jpg",
-      "hen_gio": "2027-01-10T09:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "video-04-tet-moi-nam",
-      "tieu_de": "Vì sao Tết mỗi năm một ngày, có năm Việt Nam ăn Tết khác Trung Quốc?",
-      "mo_ta": "Tết 2026 là ngày 17/2, Tết 2027 là ngày 6/2, Tết 2028 là ngày 26/1. Video giải thích vì sao âm lịch làm Tết lùi khoảng 11 ngày mỗi năm, vì sao cần tháng nhuận, luật tháng đông chí, và vì sao một tiếng chênh giữa giờ Hà Nội và Bắc Kinh làm Tết miền Bắc Việt Nam sớm hơn Trung Quốc một ngày năm 1968, và làm Tết Việt Nam lệch Trung Quốc năm 1985 và 2030.\n\n00:00 Mở đầu\n00:19 Lịch theo mặt trăng\n00:57 Tháng nhuận\n01:25 Luật của ngày đông chí\n01:38 Một tiếng đồng hồ\n02:05 Hai cái Tết lạ\n02:29 Lời kết\n\nNguồn: Đài Thiên văn Hồng Kông (bảng lịch), VietnamPlus, VnExpress, Znews, Tiền Phong, Wikipedia (Tết, Vietnamese calendar), ghi chú về lịch Trung Hoa của Đại học Oslo.\nHình ảnh và nhân vật là tranh minh họa vẽ lại; sơ đồ mặt trời, trái đất, mặt trăng không đúng tỉ lệ. Nhạc nền do kênh tự làm. Giọng đọc được tạo bằng AI.\n\n#tet #tet2027 #licham #chuyenla #lichsu",
-      "video": "video-04-tet-moi-nam/video.mp4",
-      "anh": "video-04-tet-moi-nam/thumb.jpg",
-      "hen_gio": "2026-12-31T12:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-12-lap-xuan",
-      "tieu_de": "Sao năm Đinh Mùi 2027 lại không có ngày Lập Xuân? #shorts",
-      "mo_ta": "Năm 2027, Lập Xuân là ngày 4/2, tức 28 tháng Chạp năm Bính Ngọ, hai ngày trước Tết Đinh Mùi. Lập Xuân năm 2028 là ngày 4/2, sau Tết Mậu Thân (26/1). Vì vậy cả năm Đinh Mùi không có ngày Lập Xuân. Dân gian gọi đây là năm mù, năm góa; các nhà thiên văn nói đây chỉ là chuyện cách tính lịch.\n\nNguồn: Tiền Phong, Znews, Đài Thiên văn Hồng Kông (lịch 2027).\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #lapxuan #chuyenla #shorts",
-      "video": "short-12-lap-xuan/video.mp4",
-      "hen_gio": "2027-01-01T09:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-15-nhat-thuc",
-      "tieu_de": "Mùng 1 Tết 2027 có nhật thực, sao người Việt không thấy? #shorts",
-      "mo_ta": "Mùng 1 Tết Đinh Mùi (6/2/2027) có nhật thực hình khuyên, nhưng lúc rõ nhất ở Việt Nam đã gần 11 giờ đêm nên không thấy được. Hôm ấy mặt trăng ở xa Trái Đất nên không che kín Mặt Trời, để lại vành lửa kéo dài tới 7 phút 51 giây ở giữa đường đi của bóng trăng. Ở bờ biển Tây Phi, vành lửa hiện ra ngay trước lúc Mặt Trời lặn. Không phải mùng 1 nào cũng có nhật thực, vì đường đi của mặt trăng nghiêng khoảng 5 độ.\n\nNguồn: NASA (đường đi nhật thực 6/2/2027; NASA SVS về độ nghiêng quỹ đạo mặt trăng), Wikipedia (Solar eclipse of February 6, 2027), Space.com, Tuổi Trẻ, EarthSky.\nHình ảnh và nhân vật là tranh minh họa vẽ lại; hình quỹ đạo phóng to độ nghiêng, không đúng tỉ lệ. Nhạc nền do kênh tự làm.\nKhông nhìn thẳng vào Mặt Trời bằng mắt thường, kể cả khi có nhật thực.\n\n#tet #tet2027 #nhatthuc #chuyenla #shorts",
-      "video": "short-15-nhat-thuc/video.mp4",
-      "hen_gio": "2027-01-01T02:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-16-lich-2021-2027",
-      "tieu_de": "Lịch năm 2021 dùng lại được cho 2027, trừ đúng ngày Tết? #shorts",
-      "mo_ta": "Năm 2021 và năm 2027 đều bắt đầu và kết thúc vào thứ Sáu, đều có 365 ngày, nên mọi ngày dương lịch năm 2027 rơi đúng vào thứ của ngày ấy năm 2021. Phần âm lịch thì khác: Tết 2021 là ngày 12/2, Tết 2027 là ngày 6/2. Sau 2027, phải tới năm 2038 lịch dương mới lặp lại như vậy.\n\nNguồn: Tiền Phong (dẫn Time and Date) qua CafeF, Đài Thiên văn Hồng Kông (bảng lịch 2021, 2027), tự kiểm bằng lịch của Python.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #lich2027 #chuyenla #shorts",
-      "video": "short-16-lich-2021-2027/video.mp4",
-      "hen_gio": "2027-01-03T09:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-04-giang-a-b",
-      "tieu_de": "Con tàu chết nhiều người hơn Titanic mà ít ai biết tên #shorts",
-      "mo_ta": "Năm 1948, tàu khách Giang Á rời Thượng Hải, chở gần gấp đôi sức chứa, rồi nổ tung gần cửa sông Hoàng Phố. Số người chết ước tính từ 2.750 tới gần 4.000. Bản đầy đủ có trên kênh: \"Con tàu chết nhiều người hơn Titanic mà ít ai biết tên | Tàu Giang Á 1948\".\n\nNguồn: Wikipedia (SS Kiangya), The Maritime Executive, That's Shanghai, Le Figaro Nautisme.\nHình ảnh là tranh minh họa vẽ lại, không phải ảnh thật.\n\n#lichsu #chuyenla #taugianga #shorts",
-      "video": "short-04-giang-a-b/video.mp4",
-      "hen_gio": "2027-01-02T09:00:00Z",
-      "khai_ai": false,
-      "thay_cho": "short-04-giang-a"
-    },
-    {
-      "id": "short-16-lich-2021-2027-b",
-      "tieu_de": "Lịch năm 2021 dùng lại được cho 2027, trừ đúng ngày Tết? #shorts",
-      "mo_ta": "Năm 2021 và năm 2027 đều bắt đầu và kết thúc vào thứ Sáu, đều có 365 ngày, nên mọi ngày dương lịch năm 2027 rơi đúng vào thứ của ngày ấy năm 2021. Phần âm lịch thì khác: Tết 2021 là ngày 12/2, Tết 2027 là ngày 6/2. Sau 2027, phải tới năm 2038 lịch dương mới lặp lại như vậy.\n\nNguồn: Tiền Phong (dẫn Time and Date) qua CafeF, Đài Thiên văn Hồng Kông (bảng lịch 2021, 2027), tự kiểm bằng lịch của Python.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #lich2027 #chuyenla #shorts",
-      "video": "short-16-lich-2021-2027-b/video.mp4",
-      "hen_gio": "2027-01-03T09:00:00Z",
-      "khai_ai": false
-    },
-    {
-      "id": "short-06-tet-1985-b",
-      "tieu_de": "Năm 1985, Việt Nam ăn Tết sớm hơn Trung Quốc cả một tháng #shorts",
-      "mo_ta": "Mùng 1 Tết Ất Sửu ở Việt Nam là ngày 21/1/1985, còn ở Trung Quốc là ngày 20/2/1985. Lý do: giờ Hà Nội chậm hơn giờ Bắc Kinh một tiếng, nên đông chí năm 1984 rơi vào 21/12 ở Hà Nội nhưng 22/12 ở Bắc Kinh, và các tháng âm lịch sau đó được xếp khác nhau.\n\nNguồn: Wikipedia (Vietnamese calendar), Hồ Ngọc Đức \"Computing the Vietnamese lunar calendar\" (Đại học Leipzig), lịch âm dương báo Nghệ An.\n\n#tet #tet2027 #lichsu #chuyenla #shorts",
-      "video": "short-06-tet-1985-b/video.mp4",
-      "hen_gio": "2027-01-05T00:30:00Z",
-      "khai_ai": false,
-      "thay_cho": "short-06-tet-1985"
-    },
-    {
-      "id": "short-07-sam-ratulangi-b",
-      "tieu_de": "Sao con tàu không một bóng người lại trôi vào biển Myanmar? #shorts",
-      "mo_ta": "Cuối tháng 8/2018, ngư dân Myanmar gặp tàu hàng Sam Ratulangi PB 1600 trôi gần Yangon, không người, không hàng. Hải quân Myanmar tìm ra tàu kéo Independence với 13 thủy thủ Indonesia: con tàu cũ đang được kéo từ Jakarta sang Bangladesh để phá dỡ thì dây cáp đứt trong thời tiết xấu.\n\nNguồn: AFP qua Dawn (2/9/2018), SBS News (1/9/2018), AP qua ABC7 (2/9/2018).\nHình ảnh và nhân vật là tranh minh họa vẽ lại; bản đồ là sơ đồ minh họa, không đúng tỉ lệ. Nhạc nền do kênh tự làm.\n\n#tauma #chuyenla #bian #shorts",
-      "video": "short-07-sam-ratulangi-b/video.mp4",
-      "hen_gio": "2027-01-06T09:00:00Z",
-      "khai_ai": false,
-      "thay_cho": "short-07-sam-ratulangi"
-    },
-    {
-      "id": "short-09-nam-1752-b",
-      "tieu_de": "Sao người Anh ngủ ngày 2/9 mà thức dậy đã là 14/9? #shorts",
-      "mo_ta": "Năm 1752, nước Anh bỏ lịch Julius để dùng lịch Gregory. Ngày 2/9 được nối thẳng sang ngày 14/9, và ngày đầu năm dời từ 25/3 sang 1/1. Nhiều nước châu Âu đã đổi từ năm 1582. Chuyện dân chúng nổi loạn đòi lại 11 ngày đến nay vẫn chưa chắc có thật.\n\nNguồn: History Today, The National Archives (Anh), Mental Floss.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#lichsu #chuyenla #lich #shorts",
-      "video": "short-09-nam-1752-b/video.mp4",
-      "hen_gio": "2027-01-09T09:00:00Z",
-      "khai_ai": false,
-      "thay_cho": "short-09-nam-1752"
-    },
-    {
-      "id": "video-03-nakamura-b",
-      "tieu_de": "Sao người lính cuối cùng rời rừng lại không phải người Nhật? | Nakamura Teruo",
-      "mo_ta": "Tháng 12/1974, lính Indonesia tìm thấy một người lính của quân đội Nhật vẫn sống trong rừng trên đảo Morotai. Ông là người Amis ở Đài Loan, tên thật Attun Palalin, trong quân Nhật mang tên Nakamura Teruo. Quân Nhật đã báo tử ông từ năm 1944. Trở về, ông về thẳng Đài Loan, và mất năm 1979.\n\n00:00 Mở đầu\n00:17 Chàng trai người Amis\n00:40 Bị báo tử\n00:52 Ba mươi năm trong rừng\n01:07 Được tìm thấy\n01:14 Trở về\n01:34 Lời kết\n\nNguồn: Wikipedia (Teruo Nakamura), Taipei Times (3/1/2016), TIME (1975), The Jakarta Post, Guinness World Records.\nHình ảnh và nhân vật là tranh minh họa vẽ lại, không phải ảnh thật. Nhạc nền do kênh tự làm. Giọng đọc được tạo bằng AI.\n\n#lichsu #chuyenla #thechien2 #dailoan",
-      "video": "video-03-nakamura-b/video.mp4",
-      "anh": "video-03-nakamura-b/thumb.jpg",
-      "hen_gio": "2027-01-10T09:00:00Z",
-      "khai_ai": false,
-      "thay_cho": "video-03-nakamura"
-    }
-  ],
-  "binh_luan": [
-    {
-      "id": "short-tet-2027-moi-xem-video-dai",
-      "video": "DwR0yLYbqvM",
-      "noi_dung": "Vì sao Tết mỗi năm rơi vào một ngày, và có năm Việt Nam ăn Tết trước Trung Quốc cả tháng? Mình kể kỹ trong video dài mới nhất của kênh nhé. Nhà bạn năm nay cúng tất niên ngày nào?"
-    }
-  ]
+ "video": [
+  {
+   "id": "kiem-tra-1",
+   "tieu_de": "Video kiểm tra (riêng tư, xoá được)",
+   "mo_ta": "Video thử chức năng tự đăng. Để riêng tư, xoá được.",
+   "video": "kiem-tra/test.mp4",
+   "che_do": "private"
+  },
+  {
+   "id": "short-04-giang-a",
+   "tieu_de": "Con tàu chết nhiều người hơn Titanic mà ít ai biết tên #shorts",
+   "mo_ta": "Năm 1948, tàu khách Giang Á rời Thượng Hải, chở gần gấp đôi sức chứa, rồi nổ tung gần cửa sông Hoàng Phố. Số người chết ước tính từ 2.750 tới gần 4.000. Bản đầy đủ có trên kênh: \"Con tàu chết nhiều người hơn Titanic mà ít ai biết tên | Tàu Giang Á 1948\".\n\nNguồn: Wikipedia (SS Kiangya), The Maritime Executive, That's Shanghai, Le Figaro Nautisme.\nHình ảnh là tranh minh họa vẽ lại, không phải ảnh thật.\n\n#lichsu #chuyenla #taugianga #shorts",
+   "video": "short-04-giang-a/video.mp4",
+   "hen_gio": "2027-01-02T09:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-05-guantanamo",
+   "tieu_de": "Mỹ trả tiền thuê đất mỗi năm, Cuba không thèm lĩnh #shorts",
+   "mo_ta": "Năm 1903, Mỹ thuê vùng vịnh Guantánamo của Cuba với giá 2.000 đồng tiền vàng mỗi năm. Năm 1934, số tiền được đổi thành 4.085 đô la. Sau cách mạng năm 1959, Cuba không lĩnh séc nữa. Fidel Castro nói chỉ một tờ từng được lĩnh, do nhầm lẫn. Hợp đồng chỉ chấm dứt khi cả hai nước cùng đồng ý.\n\nNguồn: Wikipedia (Guantanamo Bay), Star Tribune 10/10/2014, Fox News 7/7/2014, NZ Herald, Now I Know.\nHình ảnh là tranh minh họa vẽ lại; bản đồ là sơ đồ minh họa, không đúng tỉ lệ.\n\n#lichsu #chuyenla #cuba #shorts",
+   "video": "short-05-guantanamo/video.mp4",
+   "hen_gio": "2027-01-04T09:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-06-tet-1985",
+   "tieu_de": "Năm 1985, Việt Nam ăn Tết sớm hơn Trung Quốc cả một tháng #shorts",
+   "mo_ta": "Mùng 1 Tết Ất Sửu ở Việt Nam là ngày 21/1/1985, còn ở Trung Quốc là ngày 20/2/1985. Lý do: giờ Hà Nội chậm hơn giờ Bắc Kinh một tiếng, nên đông chí năm 1984 rơi vào 21/12 ở Hà Nội nhưng 22/12 ở Bắc Kinh, và các tháng âm lịch sau đó được xếp khác nhau.\n\nNguồn: Wikipedia (Vietnamese calendar), Hồ Ngọc Đức \"Computing the Vietnamese lunar calendar\" (Đại học Leipzig), lịch âm dương báo Nghệ An.\n\n#tet #tet2027 #lichsu #chuyenla #shorts",
+   "video": "short-06-tet-1985/video.mp4",
+   "hen_gio": "2027-01-05T00:30:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-07-sam-ratulangi",
+   "tieu_de": "Sao con tàu không một bóng người lại trôi vào biển Myanmar? #shorts",
+   "mo_ta": "Cuối tháng 8/2018, ngư dân Myanmar gặp tàu hàng Sam Ratulangi PB 1600 trôi gần Yangon, không người, không hàng. Hải quân Myanmar tìm ra tàu kéo Independence với 13 thủy thủ Indonesia: con tàu cũ đang được kéo từ Jakarta sang Bangladesh để phá dỡ thì dây cáp đứt trong thời tiết xấu.\n\nNguồn: AFP qua Dawn (2/9/2018), SBS News (1/9/2018), AP qua ABC7 (2/9/2018).\nHình ảnh và nhân vật là tranh minh họa vẽ lại; bản đồ là sơ đồ minh họa, không đúng tỉ lệ. Nhạc nền do kênh tự làm.\n\n#tauma #chuyenla #bian #shorts",
+   "video": "short-07-sam-ratulangi/video.mp4",
+   "hen_gio": "2027-01-06T09:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-08-nam-con-meo",
+   "tieu_de": "Sao người Việt có năm con mèo, còn Trung Quốc là năm con thỏ? #shorts",
+   "mo_ta": "Trung Quốc có năm con thỏ và con bò, Việt Nam lại có con mèo và con trâu. Cách giải thích hay gặp nhất là chữ Mão đọc gần giống chữ mèo, cũng có người nghĩ tới con mèo bắt chuột ngoài đồng lúa. Nhưng không ai biết chắc người Việt đổi thỏ thành mèo từ khi nào, vì sách xưa vẫn có con thỏ.\n\nNguồn: VnExpress International (2023), NPR (21/1/2023), Wikipedia (Cat (zodiac), Vietnamese calendar).\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #12congiap #chuyenla #shorts",
+   "video": "short-08-nam-con-meo/video.mp4",
+   "hen_gio": "2027-01-07T00:30:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-09-nam-1752",
+   "tieu_de": "Sao người Anh ngủ ngày 2/9 mà thức dậy đã là 14/9? #shorts",
+   "mo_ta": "Năm 1752, nước Anh bỏ lịch Julius để dùng lịch Gregory. Ngày 2/9 được nối thẳng sang ngày 14/9, và ngày đầu năm dời từ 25/3 sang 1/1. Nhiều nước châu Âu đã đổi từ năm 1582. Chuyện dân chúng nổi loạn đòi lại 11 ngày đến nay vẫn chưa chắc có thật.\n\nNguồn: History Today, The National Archives (Anh), Mental Floss.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#lichsu #chuyenla #lich #shorts",
+   "video": "short-09-nam-1752/video.mp4",
+   "hen_gio": "2027-01-09T09:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "video-03-nakamura",
+   "tieu_de": "Sao người lính cuối cùng rời rừng lại không phải người Nhật? | Nakamura Teruo",
+   "mo_ta": "Tháng 12/1974, lính Indonesia tìm thấy một người lính của quân đội Nhật vẫn sống trong rừng trên đảo Morotai. Ông là người Amis ở Đài Loan, tên thật Attun Palalin, trong quân Nhật mang tên Nakamura Teruo. Quân Nhật đã báo tử ông từ năm 1944. Trở về, ông về thẳng Đài Loan, và mất năm 1979.\n\n00:00 Mở đầu\n00:16 Chàng trai người Amis\n00:38 Bị báo tử\n00:50 Ba mươi năm trong rừng\n01:05 Được tìm thấy\n01:13 Trở về\n01:33 Lời kết\n\nNguồn: Wikipedia (Teruo Nakamura), Taipei Times (3/1/2016), TIME (1975), The Jakarta Post, Guinness World Records.\nHình ảnh và nhân vật là tranh minh họa vẽ lại, không phải ảnh thật. Nhạc nền do kênh tự làm. Giọng đọc được tạo bằng AI.\n\n#lichsu #chuyenla #thechien2 #dailoan",
+   "video": "video-03-nakamura/video.mp4",
+   "anh": "video-03-nakamura/thumb.jpg",
+   "hen_gio": "2027-01-10T09:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "video-04-tet-moi-nam",
+   "tieu_de": "Vì sao Tết mỗi năm một ngày, có năm Việt Nam ăn Tết khác Trung Quốc?",
+   "mo_ta": "Tết 2026 là ngày 17/2, Tết 2027 là ngày 6/2, Tết 2028 là ngày 26/1. Video giải thích vì sao âm lịch làm Tết lùi khoảng 11 ngày mỗi năm, vì sao cần tháng nhuận, luật tháng đông chí, và vì sao một tiếng chênh giữa giờ Hà Nội và Bắc Kinh làm Tết miền Bắc Việt Nam sớm hơn Trung Quốc một ngày năm 1968, và làm Tết Việt Nam lệch Trung Quốc năm 1985 và 2030.\n\n00:00 Mở đầu\n00:19 Lịch theo mặt trăng\n00:57 Tháng nhuận\n01:25 Luật của ngày đông chí\n01:38 Một tiếng đồng hồ\n02:05 Hai cái Tết lạ\n02:29 Lời kết\n\nNguồn: Đài Thiên văn Hồng Kông (bảng lịch), VietnamPlus, VnExpress, Znews, Tiền Phong, Wikipedia (Tết, Vietnamese calendar), ghi chú về lịch Trung Hoa của Đại học Oslo.\nHình ảnh và nhân vật là tranh minh họa vẽ lại; sơ đồ mặt trời, trái đất, mặt trăng không đúng tỉ lệ. Nhạc nền do kênh tự làm. Giọng đọc được tạo bằng AI.\n\n#tet #tet2027 #licham #chuyenla #lichsu",
+   "video": "video-04-tet-moi-nam/video.mp4",
+   "anh": "video-04-tet-moi-nam/thumb.jpg",
+   "hen_gio": "2026-12-31T12:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-12-lap-xuan",
+   "tieu_de": "Sao năm Đinh Mùi 2027 lại không có ngày Lập Xuân? #shorts",
+   "mo_ta": "Năm 2027, Lập Xuân là ngày 4/2, tức 28 tháng Chạp năm Bính Ngọ, hai ngày trước Tết Đinh Mùi. Lập Xuân năm 2028 là ngày 4/2, sau Tết Mậu Thân (26/1). Vì vậy cả năm Đinh Mùi không có ngày Lập Xuân. Dân gian gọi đây là năm mù, năm góa; các nhà thiên văn nói đây chỉ là chuyện cách tính lịch.\n\nNguồn: Tiền Phong, Znews, Đài Thiên văn Hồng Kông (lịch 2027).\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #lapxuan #chuyenla #shorts",
+   "video": "short-12-lap-xuan/video.mp4",
+   "hen_gio": "2027-01-01T09:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-15-nhat-thuc",
+   "tieu_de": "Mùng 1 Tết 2027 có nhật thực, sao người Việt không thấy? #shorts",
+   "mo_ta": "Mùng 1 Tết Đinh Mùi (6/2/2027) có nhật thực hình khuyên, nhưng lúc rõ nhất ở Việt Nam đã gần 11 giờ đêm nên không thấy được. Hôm ấy mặt trăng ở xa Trái Đất nên không che kín Mặt Trời, để lại vành lửa kéo dài tới 7 phút 51 giây ở giữa đường đi của bóng trăng. Ở bờ biển Tây Phi, vành lửa hiện ra ngay trước lúc Mặt Trời lặn. Không phải mùng 1 nào cũng có nhật thực, vì đường đi của mặt trăng nghiêng khoảng 5 độ.\n\nNguồn: NASA (đường đi nhật thực 6/2/2027; NASA SVS về độ nghiêng quỹ đạo mặt trăng), Wikipedia (Solar eclipse of February 6, 2027), Space.com, Tuổi Trẻ, EarthSky.\nHình ảnh và nhân vật là tranh minh họa vẽ lại; hình quỹ đạo phóng to độ nghiêng, không đúng tỉ lệ. Nhạc nền do kênh tự làm.\nKhông nhìn thẳng vào Mặt Trời bằng mắt thường, kể cả khi có nhật thực.\n\n#tet #tet2027 #nhatthuc #chuyenla #shorts",
+   "video": "short-15-nhat-thuc/video.mp4",
+   "hen_gio": "2027-01-01T02:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-16-lich-2021-2027",
+   "tieu_de": "Lịch năm 2021 dùng lại được cho 2027, trừ đúng ngày Tết? #shorts",
+   "mo_ta": "Năm 2021 và năm 2027 đều bắt đầu và kết thúc vào thứ Sáu, đều có 365 ngày, nên mọi ngày dương lịch năm 2027 rơi đúng vào thứ của ngày ấy năm 2021. Phần âm lịch thì khác: Tết 2021 là ngày 12/2, Tết 2027 là ngày 6/2. Sau 2027, phải tới năm 2038 lịch dương mới lặp lại như vậy.\n\nNguồn: Tiền Phong (dẫn Time and Date) qua CafeF, Đài Thiên văn Hồng Kông (bảng lịch 2021, 2027), tự kiểm bằng lịch của Python.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #lich2027 #chuyenla #shorts",
+   "video": "short-16-lich-2021-2027/video.mp4",
+   "hen_gio": "2027-01-03T09:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-04-giang-a-b",
+   "tieu_de": "Con tàu chết nhiều người hơn Titanic mà ít ai biết tên #shorts",
+   "mo_ta": "Năm 1948, tàu khách Giang Á rời Thượng Hải, chở gần gấp đôi sức chứa, rồi nổ tung gần cửa sông Hoàng Phố. Số người chết ước tính từ 2.750 tới gần 4.000. Bản đầy đủ có trên kênh: \"Con tàu chết nhiều người hơn Titanic mà ít ai biết tên | Tàu Giang Á 1948\".\n\nNguồn: Wikipedia (SS Kiangya), The Maritime Executive, That's Shanghai, Le Figaro Nautisme.\nHình ảnh là tranh minh họa vẽ lại, không phải ảnh thật.\n\n#lichsu #chuyenla #taugianga #shorts",
+   "video": "short-04-giang-a-b/video.mp4",
+   "hen_gio": "2027-01-02T09:00:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-04-giang-a"
+  },
+  {
+   "id": "short-16-lich-2021-2027-b",
+   "tieu_de": "Lịch năm 2021 dùng lại được cho 2027, trừ đúng ngày Tết? #shorts",
+   "mo_ta": "Năm 2021 và năm 2027 đều bắt đầu và kết thúc vào thứ Sáu, đều có 365 ngày, nên mọi ngày dương lịch năm 2027 rơi đúng vào thứ của ngày ấy năm 2021. Phần âm lịch thì khác: Tết 2021 là ngày 12/2, Tết 2027 là ngày 6/2. Sau 2027, phải tới năm 2038 lịch dương mới lặp lại như vậy.\n\nNguồn: Tiền Phong (dẫn Time and Date) qua CafeF, Đài Thiên văn Hồng Kông (bảng lịch 2021, 2027), tự kiểm bằng lịch của Python.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#tet #tet2027 #lich2027 #chuyenla #shorts",
+   "video": "short-16-lich-2021-2027-b/video.mp4",
+   "hen_gio": "2027-01-03T09:00:00Z",
+   "khai_ai": false
+  },
+  {
+   "id": "short-06-tet-1985-b",
+   "tieu_de": "Năm 1985, Việt Nam ăn Tết sớm hơn Trung Quốc cả một tháng #shorts",
+   "mo_ta": "Mùng 1 Tết Ất Sửu ở Việt Nam là ngày 21/1/1985, còn ở Trung Quốc là ngày 20/2/1985. Lý do: giờ Hà Nội chậm hơn giờ Bắc Kinh một tiếng, nên đông chí năm 1984 rơi vào 21/12 ở Hà Nội nhưng 22/12 ở Bắc Kinh, và các tháng âm lịch sau đó được xếp khác nhau.\n\nNguồn: Wikipedia (Vietnamese calendar), Hồ Ngọc Đức \"Computing the Vietnamese lunar calendar\" (Đại học Leipzig), lịch âm dương báo Nghệ An.\n\n#tet #tet2027 #lichsu #chuyenla #shorts",
+   "video": "short-06-tet-1985-b/video.mp4",
+   "hen_gio": "2027-01-05T00:30:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-06-tet-1985"
+  },
+  {
+   "id": "short-07-sam-ratulangi-b",
+   "tieu_de": "Sao con tàu không một bóng người lại trôi vào biển Myanmar? #shorts",
+   "mo_ta": "Cuối tháng 8/2018, ngư dân Myanmar gặp tàu hàng Sam Ratulangi PB 1600 trôi gần Yangon, không người, không hàng. Hải quân Myanmar tìm ra tàu kéo Independence với 13 thủy thủ Indonesia: con tàu cũ đang được kéo từ Jakarta sang Bangladesh để phá dỡ thì dây cáp đứt trong thời tiết xấu.\n\nNguồn: AFP qua Dawn (2/9/2018), SBS News (1/9/2018), AP qua ABC7 (2/9/2018).\nHình ảnh và nhân vật là tranh minh họa vẽ lại; bản đồ là sơ đồ minh họa, không đúng tỉ lệ. Nhạc nền do kênh tự làm.\n\n#tauma #chuyenla #bian #shorts",
+   "video": "short-07-sam-ratulangi-b/video.mp4",
+   "hen_gio": "2027-01-06T09:00:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-07-sam-ratulangi"
+  },
+  {
+   "id": "short-09-nam-1752-b",
+   "tieu_de": "Sao người Anh ngủ ngày 2/9 mà thức dậy đã là 14/9? #shorts",
+   "mo_ta": "Năm 1752, nước Anh bỏ lịch Julius để dùng lịch Gregory. Ngày 2/9 được nối thẳng sang ngày 14/9, và ngày đầu năm dời từ 25/3 sang 1/1. Nhiều nước châu Âu đã đổi từ năm 1582. Chuyện dân chúng nổi loạn đòi lại 11 ngày đến nay vẫn chưa chắc có thật.\n\nNguồn: History Today, The National Archives (Anh), Mental Floss.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\n#lichsu #chuyenla #lich #shorts",
+   "video": "short-09-nam-1752-b/video.mp4",
+   "hen_gio": "2027-01-09T09:00:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-09-nam-1752"
+  },
+  {
+   "id": "video-03-nakamura-b",
+   "tieu_de": "Sao người lính cuối cùng rời rừng lại không phải người Nhật? | Nakamura Teruo",
+   "mo_ta": "Tháng 12/1974, lính Indonesia tìm thấy một người lính của quân đội Nhật vẫn sống trong rừng trên đảo Morotai. Ông là người Amis ở Đài Loan, tên thật Attun Palalin, trong quân Nhật mang tên Nakamura Teruo. Quân Nhật đã báo tử ông từ năm 1944. Trở về, ông về thẳng Đài Loan, và mất năm 1979.\n\n00:00 Mở đầu\n00:17 Chàng trai người Amis\n00:40 Bị báo tử\n00:52 Ba mươi năm trong rừng\n01:07 Được tìm thấy\n01:14 Trở về\n01:34 Lời kết\n\nNguồn: Wikipedia (Teruo Nakamura), Taipei Times (3/1/2016), TIME (1975), The Jakarta Post, Guinness World Records.\nHình ảnh và nhân vật là tranh minh họa vẽ lại, không phải ảnh thật. Nhạc nền do kênh tự làm. Giọng đọc được tạo bằng AI.\n\n#lichsu #chuyenla #thechien2 #dailoan",
+   "video": "video-03-nakamura-b/video.mp4",
+   "anh": "video-03-nakamura-b/thumb.jpg",
+   "hen_gio": "2027-01-10T09:00:00Z",
+   "khai_ai": false,
+   "thay_cho": "video-03-nakamura"
+  }
+ ],
+ "binh_luan": [
+  {
+   "id": "short-tet-2027-moi-xem-video-dai",
+   "video": "DwR0yLYbqvM",
+   "noi_dung": "Vì sao Tết mỗi năm rơi vào một ngày, và có năm Việt Nam ăn Tết trước Trung Quốc cả tháng? Mình kể kỹ trong video dài mới nhất của kênh nhé. Nhà bạn năm nay cúng tất niên ngày nào?"
+  },
+  {
+   "id": "bl-nhat-thuc",
+   "video": "Sw_0LBT9Ejs",
+   "noi_dung": "Vì sao mùng 1 Tết mỗi năm lại rơi vào một ngày khác? Mình kể kỹ trong video dài trên trang @buucucchuyenla nhé. Nhà bạn đã chọn ngày cúng tất niên chưa?"
+  },
+  {
+   "id": "bl-lap-xuan",
+   "video": "j_sUn1aky2k",
+   "noi_dung": "Vì sao Tết năm sớm năm muộn? Video dài về Tết trên trang @buucucchuyenla giải thích từng bước. Nhà bạn có kiêng cưới vào năm không có Lập Xuân không?"
+  },
+  {
+   "id": "bl-con-meo",
+   "video": "ShwzSWdYUBU",
+   "noi_dung": "Bạn tuổi con gì? Còn vì sao có năm Việt Nam và Trung Quốc ăn Tết khác ngày, mời bạn xem video dài trên trang @buucucchuyenla."
+  },
+  {
+   "id": "bl-giang-a",
+   "video": "fk4WSaVXym8",
+   "noi_dung": "Chuyện tàu Giang Á đầy đủ hơn nằm trong video dài trên trang @buucucchuyenla. Bạn đã từng nghe tên con tàu này chưa?"
+  },
+  {
+   "id": "bl-lich-2021",
+   "video": "-TftKtDaw_E",
+   "noi_dung": "Dương lịch lặp lại được, sao Tết thì không? Video dài về Tết trên trang @buucucchuyenla có câu trả lời. Nhà bạn còn giữ tờ lịch 2021 nào không?"
+  },
+  {
+   "id": "bl-tet-1985",
+   "video": "5AOEDiDTF08",
+   "noi_dung": "Năm 2030, Tết Việt Nam lại lệch Trung Quốc thêm một lần nữa. Vì sao thì mình kể trong video dài trên trang @buucucchuyenla. Có ai còn nhớ Tết 1985 không?"
+  },
+  {
+   "id": "bl-tau-ma",
+   "video": "7Shtyote53k",
+   "noi_dung": "Một con tàu khác cũng trôi mà không một bóng người là Mary Celeste, có video dài trên trang @buucucchuyenla. Theo bạn, tàu nào lạ hơn?"
+  }
+ ]
 }
