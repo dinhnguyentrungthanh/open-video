@@ -1,0 +1,11 @@
+{
+  "video": [
+    {
+      "id": "kiem-tra-1",
+      "tieu_de": "Video kiểm tra (riêng tư, xoá được)",
+      "mo_ta": "Video thử chức năng tự đăng. Để riêng tư, xoá được.",
+      "video": "kiem-tra/test.mp4",
+      "che_do": "private"
+    }
+  ]
+}
