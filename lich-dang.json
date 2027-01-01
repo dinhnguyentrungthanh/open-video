@@ -158,6 +158,68 @@
    "video": "short-17-tuoi-mu/video.mp4",
    "hen_gio": "2027-01-02T00:30:00Z",
    "khai_ai": false
+  },
+  {
+   "id": "short-17-tuoi-mu-c",
+   "tieu_de": "Sao em bé sinh ngày 29 Tết năm nay, hôm sau đã 2 tuổi mụ? | Chuyện lạ đón Tết, tập 1 #shorts",
+   "mo_ta": "Theo cách tính tuổi mụ truyền thống, em bé vừa sinh ra đã được tính 1 tuổi, và cả nhà cùng thêm một tuổi mỗi khi qua Tết. Năm nay tháng Chạp chỉ có 29 ngày, Tết rơi vào 6/2/2027, nên em bé sinh ngày 29 Tết (5/2) sáng hôm sau đã 2 tuổi mụ. Hàn Quốc từng tính tuổi gần giống vậy nhưng cộng tuổi vào ngày 1/1, cho tới khi luật mới có hiệu lực ngày 28/6/2023.\n\nNguồn: Vdict (tuổi mụ), Wikipedia (East Asian age reckoning), Thư viện Quốc hội Mỹ, Al Jazeera, VnExpress; ngày Tết và tháng Chạp tính theo giờ Việt Nam, đối chiếu lịch thiên văn Hải quân Mỹ.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\nChuyện lạ đón Tết là loạt Short mỗi tập một chuyện về Tết, chạy tới mùng 1 Tết (6/2/2027). Tập 2 (3/1): vì sao cuốn lịch năm 2021 dùng lại được cho năm 2027.\n\n#tet #tet2027 #tuoimu #chuyenladontet #shorts",
+   "video": "short-17-tuoi-mu-c/video.mp4",
+   "hen_gio": "2027-01-02T00:30:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-17-tuoi-mu"
+  },
+  {
+   "id": "short-16-lich-2021-2027-c",
+   "tieu_de": "Lịch năm 2021 dùng lại được cho 2027, trừ đúng ngày Tết? | Chuyện lạ đón Tết, tập 2 #shorts",
+   "mo_ta": "Năm 2021 và năm 2027 đều bắt đầu và kết thúc vào thứ Sáu, đều có 365 ngày, nên mọi ngày dương lịch năm 2027 rơi đúng vào thứ của ngày ấy năm 2021. Phần âm lịch thì khác: Tết 2021 là ngày 12/2, Tết 2027 là ngày 6/2. Sau 2027, phải tới năm 2038 lịch dương mới lặp lại như vậy.\n\nNguồn: Tiền Phong (dẫn Time and Date) qua CafeF, Đài Thiên văn Hồng Kông (bảng lịch 2021, 2027), tự kiểm bằng lịch của Python.\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\nChuyện lạ đón Tết là loạt Short mỗi tập một chuyện về Tết, chạy tới mùng 1 Tết (6/2/2027). Tập 3 (5/1): vì sao Tết 1985 Việt Nam sớm hơn Trung Quốc gần một tháng.\n\n#tet #tet2027 #lich2027 #chuyenladontet #shorts",
+   "video": "short-16-lich-2021-2027-c/video.mp4",
+   "hen_gio": "2027-01-03T09:00:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-16-lich-2021-2027-b"
+  },
+  {
+   "id": "short-05-guantanamo-c",
+   "tieu_de": "Mỹ trả tiền thuê đất mỗi năm, Cuba không thèm lĩnh #shorts",
+   "mo_ta": "Năm 1903, Mỹ thuê vùng vịnh Guantánamo của Cuba với giá 2.000 đồng tiền vàng mỗi năm. Năm 1934, số tiền được đổi thành 4.085 đô la. Sau cách mạng năm 1959, Cuba không lĩnh séc nữa. Fidel Castro nói chỉ một tờ từng được lĩnh, do nhầm lẫn. Hợp đồng chỉ chấm dứt khi cả hai nước cùng đồng ý.\n\nNguồn: Wikipedia (Guantanamo Bay), Star Tribune 10/10/2014, Fox News 7/7/2014, NZ Herald, Now I Know.\nHình ảnh là tranh minh họa vẽ lại; bản đồ là sơ đồ minh họa, không đúng tỉ lệ.\n\n#lichsu #chuyenla #cuba #shorts",
+   "video": "short-05-guantanamo-c/video.mp4",
+   "hen_gio": "2027-01-04T09:00:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-05-guantanamo"
+  },
+  {
+   "id": "short-06-tet-1985-c",
+   "tieu_de": "Năm 1985, Việt Nam ăn Tết sớm hơn Trung Quốc cả một tháng | Chuyện lạ đón Tết, tập 3 #shorts",
+   "mo_ta": "Mùng 1 Tết Ất Sửu ở Việt Nam là ngày 21/1/1985, còn ở Trung Quốc là ngày 20/2/1985. Lý do: giờ Hà Nội chậm hơn giờ Bắc Kinh một tiếng, nên đông chí năm 1984 rơi vào 21/12 ở Hà Nội nhưng 22/12 ở Bắc Kinh, và các tháng âm lịch sau đó được xếp khác nhau.\n\nNguồn: Wikipedia (Vietnamese calendar), Hồ Ngọc Đức \"Computing the Vietnamese lunar calendar\" (Đại học Leipzig), lịch âm dương báo Nghệ An.\n\nChuyện lạ đón Tết là loạt Short mỗi tập một chuyện về Tết, chạy tới mùng 1 Tết (6/2/2027). Tập 4 (7/1): vì sao người Việt có năm con mèo, còn Trung Quốc là năm con thỏ.\n\n#tet #tet2027 #lichsu #chuyenladontet #shorts",
+   "video": "short-06-tet-1985-c/video.mp4",
+   "hen_gio": "2027-01-05T00:30:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-06-tet-1985-b"
+  },
+  {
+   "id": "short-07-sam-ratulangi-c",
+   "tieu_de": "Sao con tàu không một bóng người lại trôi vào biển Myanmar? #shorts",
+   "mo_ta": "Cuối tháng 8/2018, ngư dân Myanmar gặp tàu hàng Sam Ratulangi PB 1600 trôi gần Yangon, không người, không hàng. Hải quân Myanmar tìm ra tàu kéo Independence với 13 thủy thủ Indonesia: con tàu cũ đang được kéo từ Jakarta sang Bangladesh để phá dỡ thì dây cáp đứt trong thời tiết xấu.\n\nNguồn: AFP qua Dawn (2/9/2018), SBS News (1/9/2018), AP qua ABC7 (2/9/2018).\nHình ảnh và nhân vật là tranh minh họa vẽ lại; bản đồ là sơ đồ minh họa, không đúng tỉ lệ. Nhạc nền do kênh tự làm.\n\n#tauma #chuyenla #bian #shorts",
+   "video": "short-07-sam-ratulangi-c/video.mp4",
+   "hen_gio": "2027-01-06T09:00:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-07-sam-ratulangi-b"
+  },
+  {
+   "id": "short-08-nam-con-meo-c",
+   "tieu_de": "Sao người Việt có năm con mèo, còn Trung Quốc là năm con thỏ? | Chuyện lạ đón Tết, tập 4 #shorts",
+   "mo_ta": "Trung Quốc có năm con thỏ và con bò, Việt Nam lại có con mèo và con trâu. Cách giải thích hay gặp nhất là chữ Mão đọc gần giống chữ mèo, cũng có người nghĩ tới con mèo bắt chuột ngoài đồng lúa. Nhưng không ai biết chắc người Việt đổi thỏ thành mèo từ khi nào, vì sách xưa vẫn có con thỏ.\n\nNguồn: VnExpress International (2023), NPR (21/1/2023), Wikipedia (Cat (zodiac), Vietnamese calendar).\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\nChuyện lạ đón Tết là loạt Short mỗi tập một chuyện về Tết, chạy tới mùng 1 Tết (6/2/2027). Tập 5 (9/1): vì sao phải tuốt trụi lá đào thì hoa mới nở đúng Tết.\n\n#tet #tet2027 #12congiap #chuyenladontet #shorts",
+   "video": "short-08-nam-con-meo-c/video.mp4",
+   "hen_gio": "2027-01-07T00:30:00Z",
+   "khai_ai": false,
+   "thay_cho": "short-08-nam-con-meo"
+  },
+  {
+   "id": "short-18-tuot-la-dao",
+   "tieu_de": "Vì sao phải tuốt trụi lá đào thì hoa mới nở đúng Tết? | Chuyện lạ đón Tết, tập 5 #shorts",
+   "mo_ta": "Khoảng 30 đến 45 ngày trước Tết, người trồng đào Nhật Tân (Hà Nội) tuốt hết lá cây để cây dồn dinh dưỡng nuôi nụ, hoa nở đều và đúng dịp. Năm nay họ bắt đầu từ đầu tháng 11 âm lịch. Ở miền Nam, nhiều nhà lặt lá mai vào khoảng 10 đến 15 tháng Chạp; rằm tháng Chạp năm nay là ngày 22/1/2027. Dù vậy, nắng nóng kéo dài có thể làm hoa nở sớm, rét đậm làm hoa nở muộn.\n\nNguồn: Tuổi Trẻ (23/12/2026), VnExpress (27/12/2026), VOH, Sài Gòn Giải Phóng, Tuổi Trẻ (mai Đà Nẵng nở muộn vì mưa lạnh).\nHình ảnh và nhân vật là tranh minh họa vẽ lại. Nhạc nền do kênh tự làm.\n\nChuyện lạ đón Tết là loạt Short mỗi tập một chuyện về Tết, chạy tới mùng 1 Tết (6/2/2027). Tập 6 (12/1): vì sao Tết 2030 Việt Nam sớm hơn Trung Quốc một ngày.\n\n#tet #tet2027 #hoadao #hoamai #chuyenladontet #shorts",
+   "video": "short-18-tuot-la-dao/video.mp4",
+   "hen_gio": "2027-01-09T09:00:00Z",
+   "khai_ai": false
   }
  ],
  "binh_luan": [
